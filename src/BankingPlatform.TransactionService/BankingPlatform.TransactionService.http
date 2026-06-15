@@ -1,0 +1,6 @@
+@BankingPlatform.TransactionService_HostAddress = http://localhost:5002
+
+GET {{BankingPlatform.TransactionService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
