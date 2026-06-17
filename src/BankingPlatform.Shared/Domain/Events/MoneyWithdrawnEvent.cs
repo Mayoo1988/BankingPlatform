@@ -6,7 +6,16 @@ using System.Threading.Tasks;
 
 namespace BankingPlatform.Shared.Domain.Events
 {
-    internal class MoneyWithdrawnEvent
+    public  class MoneyWithdrawnEvent:DomainEvent
     {
+        public Guid AccountId {  get; }
+
+        public decimal Amount { get; }
+
+        public MoneyWithdrawnEvent (Guid accountId, decimal amount)
+        {
+            AccountId = accountId; 
+            Amount = amount;
+        }
     }
 }

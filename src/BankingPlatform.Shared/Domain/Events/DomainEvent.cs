@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace BankingPlatform.Shared.Domain.Events
 {
-    internal class DomainEvent
+    // Abstract base — cannot be instantiated directly
+    // Every domain event has an Id and timestamp automatically
+    public abstract class DomainEvent
     {
+        public Guid Id { get; }=   Guid.NewGuid();
+
+        public DateTime OccuredAt { get; } = DateTime.UtcNow;
     }
 }
